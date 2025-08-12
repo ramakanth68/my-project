@@ -1,0 +1,23 @@
+public class Main {
+//potato french fries
+    /*hello
+    hhhh
+     */
+    public static void main(String[] args){
+        int age=22,a=5,b=6;
+        int c=a+b;
+        boolean isStudent=false;
+      System.out.println("Potato");
+      System.out.println("fries");
+        System.out.println("2$");
+        System.out.println("your age is "+age);
+        System.out.println("sum = "+c);
+        System.out.println(""+isStudent);
+        if(isStudent){
+            System.out.println("you are a student ");
+        }
+        else {
+            System.out.println("you are not a student");
+        }
+    }
+}
